@@ -20,7 +20,7 @@ The goal is to stay **neutral, accurate, and current**. Subjective claims (e.g. 
 - **Vendor:** Apple.
 - **First release:** 2001 (Mac OS X 10.0); renamed macOS in 2016. Heritage traces to NeXTSTEP (1989).
 - **License:** Proprietary; only licensed to run on Apple hardware.
-- **Hardware:** Apple Silicon (M-series, ARM) and, for older machines, Intel x86_64. No legal install on non-Apple hardware.
+- **Hardware:** Apple Silicon (M-series ARM, and A-series beginning with the MacBook Neo's A18 Pro in March 2026) and, for older machines, Intel x86_64. No legal install on non-Apple hardware.
 - **Market position:** Smaller share than Windows globally, large in creative / engineering professional segments.
 - **Signature traits:** Tightly integrated hardware + software, Unix underpinnings (certified Unix), strong tooling for design, audio, video, and software development. Long battery life and quiet operation on Apple Silicon laptops.
 
@@ -41,7 +41,7 @@ For each axis we want a 1–2 sentence claim per OS, written to be true without 
 ### Hardware
 
 - **Windows:** Widest hardware support of any desktop OS. Vendors include Dell, HP, Lenovo, ASUS, MSI, Microsoft Surface, plus self-built PCs.
-- **macOS:** Apple hardware only. Apple Silicon delivers strong performance per watt; trade-off is no upgradeable RAM/storage on most machines.
+- **macOS:** Apple hardware only. Apple Silicon delivers strong performance per watt; trade-off is no upgradeable RAM/storage on most machines. The MacBook Neo (March 2026) is the first Mac to use an A-series chip (A18 Pro) rather than the M-series.
 - **Linux:** Runs on almost anything, including old machines. Hardware-vendor support varies — most stuff "just works" today, but exotic peripherals (fingerprint readers, some Wi-Fi chips, NVIDIA GPUs) can still need fiddling.
 
 ### Software & ecosystem
@@ -53,7 +53,7 @@ For each axis we want a 1–2 sentence claim per OS, written to be true without 
 ### Cost
 
 - **Windows:** OS license cost is bundled with most new PCs. Standalone Windows 11 Home: ~$140 USD. Hardware range from ~$300 to >$3000.
-- **macOS:** OS updates are free. You pay through the hardware: Macs start around $599 (Mac mini) and go up. No low-end option.
+- **macOS:** OS updates are free. You pay through the hardware: Macs now start at $599 — the Mac mini and the MacBook Neo (released March 2026, the cheapest MacBook Apple has ever sold) both hit that floor. The Neo's 8 GB RAM is fixed with no upgrade SKU.
 - **Linux:** OS is free. You can install on hardware you already own, including old machines, making it the cheapest path to a working computer.
 
 ### Customization & control
