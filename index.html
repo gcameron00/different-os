@@ -1,17 +1,420 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>Home</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <meta name="description" content="A short presentation comparing Windows, macOS, and Linux to help you choose the right desktop operating system." />
+    <title>Different OS - Windows vs. macOS vs. Linux</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
     <script defer src="/assets/js/main.js"></script>
   </head>
   <body>
-    <h1>It works 🎉</h1>
-    <p>This site is deployed using Cloudflare Pages.</p>
-    <p><a href="/about/">About</a></p>
+    <a class="skip-link" href="#deck">Skip to slides</a>
+
+    <header class="topbar" role="banner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">&#8984;</span>
+        <span class="brand-text">Different OS</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Primary">
+        <a href="/about/">About</a>
+        <button type="button" id="theme-toggle" class="icon-button" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">&#9680;</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="deck" class="deck" tabindex="-1" aria-roledescription="presentation">
+      <!-- Slide 1: Title -->
+      <section class="slide slide--title" aria-label="Title slide">
+        <div class="slide-inner">
+          <p class="eyebrow">A short presentation</p>
+          <h1 class="title">Choosing your OS</h1>
+          <p class="subtitle">Windows &middot; macOS &middot; Linux &mdash; what's different, and how to pick.</p>
+          <p class="hint">Use <kbd>&rarr;</kbd> / <kbd>&larr;</kbd> or swipe to navigate.</p>
+        </div>
+      </section>
+
+      <!-- Slide 2: Why this matters -->
+      <section class="slide" aria-label="Why the OS matters">
+        <div class="slide-inner">
+          <h2>Why the OS matters</h2>
+          <p class="lede">
+            Your operating system shapes nearly everything you do on a computer &mdash; which apps you can run, how you fix problems, what your hardware costs, even how long the battery lasts.
+          </p>
+          <p>
+            Most people inherit an OS rather than choose one. This deck walks through the real differences so you can pick the one that fits the way you actually work.
+          </p>
+        </div>
+      </section>
+
+      <!-- Slide 3: Meet the contenders -->
+      <section class="slide" aria-label="Meet the contenders">
+        <div class="slide-inner">
+          <h2>Meet the contenders</h2>
+          <div class="cards">
+            <article class="card card--windows">
+              <h3>Windows</h3>
+              <p class="card-meta">Microsoft &middot; since 1985</p>
+              <p>The most-used desktop OS in the world. Runs on the widest range of hardware and has the largest software and game library.</p>
+            </article>
+            <article class="card card--macos">
+              <h3>macOS</h3>
+              <p class="card-meta">Apple &middot; since 2001</p>
+              <p>Tightly integrated with Apple hardware. Unix under the hood, polished UX above, and the only place you can develop for iPhone.</p>
+            </article>
+            <article class="card card--linux">
+              <h3>Linux</h3>
+              <p class="card-meta">Community &middot; since 1991</p>
+              <p>Free, open source, infinitely customizable. Dozens of "distros" with different defaults. Powers most of the internet.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Windows overview -->
+      <section class="slide" aria-label="Windows overview">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--windows">Windows</span> in one slide</h2>
+          <ul class="kv">
+            <li><span>Maker</span><span>Microsoft</span></li>
+            <li><span>Latest</span><span>Windows 11</span></li>
+            <li><span>License</span><span>Proprietary, paid (usually bundled with the PC)</span></li>
+            <li><span>Runs on</span><span>Just about any PC &mdash; x86_64 and ARM</span></li>
+            <li><span>Strengths</span><span>Software variety, gaming, enterprise tooling, backwards compatibility</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Slide 5: macOS overview -->
+      <section class="slide" aria-label="macOS overview">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--macos">macOS</span> in one slide</h2>
+          <ul class="kv">
+            <li><span>Maker</span><span>Apple</span></li>
+            <li><span>Latest</span><span>macOS (current annual release)</span></li>
+            <li><span>License</span><span>Proprietary; only legal on Apple hardware</span></li>
+            <li><span>Runs on</span><span>Macs only &mdash; Apple Silicon (M-series) or older Intel</span></li>
+            <li><span>Strengths</span><span>Hardware/software fit, Unix shell, creative pro apps, battery life</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Slide 6: Linux overview -->
+      <section class="slide" aria-label="Linux overview">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--linux">Linux</span> in one slide</h2>
+          <ul class="kv">
+            <li><span>Maker</span><span>Linus Torvalds + a global community</span></li>
+            <li><span>Distros</span><span>Ubuntu, Fedora, Debian, Arch, Mint, Pop!_OS, &hellip;</span></li>
+            <li><span>License</span><span>Free and open source (GPL et al.)</span></li>
+            <li><span>Runs on</span><span>Practically anything &mdash; including hardware you already own</span></li>
+            <li><span>Strengths</span><span>Cost, customization, transparency, server / dev workflows</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Comparison: hardware -->
+      <section class="slide" aria-label="Hardware comparison">
+        <div class="slide-inner">
+          <h2>Hardware</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Widest hardware support of any desktop OS. Vendors include Dell, HP, Lenovo, ASUS, MSI, Microsoft Surface, plus self-built PCs.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Apple hardware only. Apple Silicon delivers strong performance per watt; trade-off is little to no RAM / SSD upgradeability.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Runs on almost anything, including old machines. Edge-case peripherals (some Wi-Fi, fingerprint readers, certain GPUs) can still need fiddling.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: software & ecosystem -->
+      <section class="slide" aria-label="Software and ecosystem comparison">
+        <div class="slide-inner">
+          <h2>Software &amp; ecosystem</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Largest catalog of desktop apps and games. Installs come from the web, the Microsoft Store, or <code>winget</code>.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Strong catalog including first-party Apple apps (Final Cut, Logic, Xcode). Mac App Store + Homebrew cover most needs.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Vast open-source catalog via package managers (<code>apt</code>, <code>dnf</code>, <code>pacman</code>) and Flatpak. Some commercial apps (Adobe, Final Cut) aren't available.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: cost -->
+      <section class="slide" aria-label="Cost comparison">
+        <div class="slide-inner">
+          <h2>Cost</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>License usually bundled with the PC. Standalone Windows 11 Home is about $140. Hardware ranges from ~$300 to &gt;$3,000.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>OS updates are free; you pay through the hardware. Macs start around $599 (Mac mini) &mdash; there is no low-end option.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>OS is free. You can install on hardware you already own, including old laptops &mdash; the cheapest path to a working computer.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: customization -->
+      <section class="slide" aria-label="Customization comparison">
+        <div class="slide-inner">
+          <h2>Customization &amp; control</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Themes, taskbar tweaks, plenty of third-party utilities. The core UI is fixed.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Deliberately limited UI customization. A few appearance settings and third-party window managers.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>The most customizable of the three. Pick your desktop environment, window manager, theme &mdash; even your kernel.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: gaming -->
+      <section class="slide" aria-label="Gaming comparison">
+        <div class="slide-inner">
+          <h2>Gaming</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>The best-supported desktop gaming platform. Practically every PC game runs natively.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Improving on Apple Silicon (Game Porting Toolkit, more native ports), but still the smallest AAA catalog.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Massively improved by Valve's <strong>Proton</strong> (which powers the Steam Deck). Most modern Steam games run; some anti-cheat in competitive shooters does not.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: development -->
+      <section class="slide" aria-label="Development comparison">
+        <div class="slide-inner">
+          <h2>Development</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Excellent for .NET, Unreal / Unity game dev, and Windows-targeted work. WSL 2 gives a real Linux environment alongside Windows.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Popular default for web, mobile, and cross-platform open source work. Required for iOS / native Apple development.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Native environment for most server / cloud / DevOps work. No translation layer needed.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: privacy -->
+      <section class="slide" aria-label="Privacy and telemetry comparison">
+        <div class="slide-inner">
+          <h2>Privacy &amp; telemetry</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Telemetry on by default; granular opt-outs exist but require digging. Microsoft account is encouraged.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Telemetry on by default with opt-outs. Apple emphasizes on-device processing; iCloud is opt-in.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Most distros collect little to no telemetry. Anything that exists is usually opt-in and inspectable in source.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Comparison: learning curve -->
+      <section class="slide" aria-label="Learning curve and support comparison">
+        <div class="slide-inner">
+          <h2>Learning curve &amp; support</h2>
+          <div class="compare">
+            <div class="compare-col compare-col--windows">
+              <h3>Windows</h3>
+              <p>Familiar to most users. Enormous online community plus official Microsoft support channels.</p>
+            </div>
+            <div class="compare-col compare-col--macos">
+              <h3>macOS</h3>
+              <p>Easy for new users; consistent across Apple devices. Apple Support is a real phone-call option.</p>
+            </div>
+            <div class="compare-col compare-col--linux">
+              <h3>Linux</h3>
+              <p>Steeper if you wander off beginner-friendly distros. Support is community-driven &mdash; forums and wikis instead of a vendor.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pros & cons: Windows -->
+      <section class="slide" aria-label="Windows pros and cons">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--windows">Windows</span> &mdash; pros &amp; cons</h2>
+          <div class="proscons">
+            <div class="proscons-col proscons-col--pros">
+              <h3>Pros</h3>
+              <ul>
+                <li>Runs the most software and games.</li>
+                <li>Cheapest path to powerful hardware (custom PCs).</li>
+                <li>Huge community and enterprise tooling.</li>
+              </ul>
+            </div>
+            <div class="proscons-col proscons-col--cons">
+              <h3>Cons</h3>
+              <ul>
+                <li>More telemetry and built-in advertising in the default install.</li>
+                <li>Updates can be disruptive (forced reboots, big downloads).</li>
+                <li>UX consistency varies between Microsoft and third-party apps.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pros & cons: macOS -->
+      <section class="slide" aria-label="macOS pros and cons">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--macos">macOS</span> &mdash; pros &amp; cons</h2>
+          <div class="proscons">
+            <div class="proscons-col proscons-col--pros">
+              <h3>Pros</h3>
+              <ul>
+                <li>Tight hardware/software integration &mdash; things tend to "just work."</li>
+                <li>Excellent battery life and quiet thermals on Apple Silicon.</li>
+                <li>Unix shell out of the box; no compatibility layer needed for most dev work.</li>
+              </ul>
+            </div>
+            <div class="proscons-col proscons-col--cons">
+              <h3>Cons</h3>
+              <ul>
+                <li>Locked to Apple hardware &mdash; no cheap entry, no DIY.</li>
+                <li>Little to no upgradeability (soldered RAM / SSD on most models).</li>
+                <li>Smaller native game library than Windows.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pros & cons: Linux -->
+      <section class="slide" aria-label="Linux pros and cons">
+        <div class="slide-inner">
+          <h2><span class="os-pill os-pill--linux">Linux</span> &mdash; pros &amp; cons</h2>
+          <div class="proscons">
+            <div class="proscons-col proscons-col--pros">
+              <h3>Pros</h3>
+              <ul>
+                <li>Free, open, and customizable to any depth.</li>
+                <li>Runs well on old hardware &mdash; great for reviving older laptops.</li>
+                <li>Best fit for transparent, scriptable, server-style work.</li>
+              </ul>
+            </div>
+            <div class="proscons-col proscons-col--cons">
+              <h3>Cons</h3>
+              <ul>
+                <li>Major commercial creative apps (Adobe, Final Cut) don't run natively.</li>
+                <li>Driver and peripheral support is mostly good, occasionally rough at the edges.</li>
+                <li>More likely to need a terminal session when something obscure breaks.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selection guide -->
+      <section class="slide" aria-label="Choose your OS">
+        <div class="slide-inner">
+          <h2>Choose your OS</h2>
+          <p class="lede">Pick the row that matches you best.</p>
+          <table class="picker">
+            <thead>
+              <tr><th scope="col">If you mostly&hellip;</th><th scope="col">Pick</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Play PC games, especially competitive multiplayer</td><td><span class="os-pill os-pill--windows">Windows</span></td></tr>
+              <tr><td>Edit video / music / photos and want least friction</td><td><span class="os-pill os-pill--macos">macOS</span> <span class="muted">(or Windows + strong GPU)</span></td></tr>
+              <tr><td>Develop iOS or native Apple apps</td><td><span class="os-pill os-pill--macos">macOS</span> <span class="muted">(required)</span></td></tr>
+              <tr><td>Do web / cloud / backend development</td><td><span class="os-pill os-pill--macos">macOS</span> &middot; <span class="os-pill os-pill--linux">Linux</span> <span class="muted">(or Windows + WSL)</span></td></tr>
+              <tr><td>Want a laptop with great battery life and resale</td><td><span class="os-pill os-pill--macos">macOS</span></td></tr>
+              <tr><td>Are on a tight budget or reviving older hardware</td><td><span class="os-pill os-pill--linux">Linux</span></td></tr>
+              <tr><td>Want maximum customization and to learn the internals</td><td><span class="os-pill os-pill--linux">Linux</span></td></tr>
+              <tr><td>Need specific Windows-only software (corporate, CAD, EDA)</td><td><span class="os-pill os-pill--windows">Windows</span></td></tr>
+              <tr><td>Just want it to "work" with the least learning</td><td><span class="os-pill os-pill--macos">macOS</span> <span class="muted">new</span> &middot; <span class="os-pill os-pill--windows">Windows</span> <span class="muted">existing PC</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Summary -->
+      <section class="slide" aria-label="Summary">
+        <div class="slide-inner">
+          <h2>Summary</h2>
+          <ul class="big-points">
+            <li><strong>None of the three is "best"</strong> &mdash; they make different trade-offs.</li>
+            <li><span class="os-pill os-pill--windows">Windows</span> wins on <em>breadth</em> &mdash; software, games, hardware choice.</li>
+            <li><span class="os-pill os-pill--macos">macOS</span> wins on <em>polish</em> &mdash; integration, battery, creative pro tools.</li>
+            <li><span class="os-pill os-pill--linux">Linux</span> wins on <em>freedom</em> &mdash; cost, customization, transparency.</li>
+            <li>The right answer is the one that matches the work <em>you</em> actually do.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- End slide -->
+      <section class="slide slide--end" aria-label="End of presentation">
+        <div class="slide-inner">
+          <h2>Thanks!</h2>
+          <p class="lede">More on this project, sources, and how to contribute:</p>
+          <p><a class="cta" href="/about/">About this site &rarr;</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="controls" role="region" aria-label="Slide navigation">
+      <div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+      <div class="controls-row">
+        <button type="button" id="prev" class="nav-button" aria-label="Previous slide" title="Previous (&larr;)">&larr;</button>
+        <div class="dots" id="dots" role="tablist" aria-label="Slides"></div>
+        <button type="button" id="next" class="nav-button" aria-label="Next slide" title="Next (&rarr;)">&rarr;</button>
+        <div class="counter" id="counter" aria-live="polite" aria-atomic="true">1 / 1</div>
+      </div>
+    </footer>
   </body>
 </html>
