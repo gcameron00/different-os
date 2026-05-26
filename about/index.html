@@ -1,15 +1,76 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>About</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <meta name="description" content="About Different OS - a presentation comparing Windows, macOS, and Linux." />
+    <title>About - Different OS</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/main.js"></script>
   </head>
-  <body>
-    <h1>About</h1>
-    <p><a href="/">Back home</a></p>
+  <body class="page">
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="topbar" role="banner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">&#8984;</span>
+        <span class="brand-text">Different OS</span>
+      </a>
+      <nav class="topbar-nav" aria-label="Primary">
+        <a href="/">Presentation</a>
+        <a href="/about/" aria-current="page">About</a>
+        <button type="button" id="theme-toggle" class="icon-button" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">&#9680;</span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="content" class="page-content">
+      <article>
+        <h1>About Different OS</h1>
+        <p class="lede">
+          Different OS is a short, opinion-light presentation that helps people understand the differences between the three major desktop operating systems &mdash; Windows, macOS, and Linux &mdash; and choose the one that fits how they actually work.
+        </p>
+
+        <h2>Why does this exist?</h2>
+        <p>
+          Most people inherit an OS. They use whatever came on the laptop they were handed at school or work, and they never really compare. That's fine, until the day they're shopping for a new machine, changing jobs, or watching a friend struggle with the wrong tool for the job. This site exists for that moment.
+        </p>
+
+        <h2>How to read it</h2>
+        <p>
+          The home page is a slide deck. Use <kbd>&rarr;</kbd> / <kbd>&larr;</kbd>, <kbd>Space</kbd>, swipe, or click the on-screen buttons to move through it. The URL changes as you go, so you can deep-link to a specific slide.
+        </p>
+
+        <h2>Editorial stance</h2>
+        <p>
+          No OS is "best." Each one is the right answer for some people and the wrong answer for others. Wherever possible the content stays concrete &mdash; comparing specific traits like cost, hardware support, or app catalog &mdash; rather than throwing around words like "elegant" or "powerful."
+        </p>
+
+        <h2>How it's built</h2>
+        <ul>
+          <li>Plain HTML, CSS, and JavaScript &mdash; <strong>no framework, no build step</strong>.</li>
+          <li>Hosted on <a href="https://pages.cloudflare.com/" rel="noopener">Cloudflare Pages</a>.</li>
+          <li>Light / dark mode follows your system preference and can be toggled.</li>
+          <li>Source lives at <a href="https://github.com/gcameron00/different-os" rel="noopener">github.com/gcameron00/different-os</a>.</li>
+        </ul>
+
+        <h2>Contributing</h2>
+        <p>
+          Spot something wrong or out of date? Open an issue or a pull request &mdash; ideally with a source link. Slide content lives directly in <code>index.html</code> as <code>&lt;section class="slide"&gt;</code> elements; the slide engine picks them up automatically.
+        </p>
+
+        <h2>Project docs</h2>
+        <ul>
+          <li><a href="https://github.com/gcameron00/different-os/blob/main/README.md" rel="noopener">README</a> &mdash; project overview.</li>
+          <li><a href="https://github.com/gcameron00/different-os/blob/main/docs/IMPLEMENTATION_PLAN.md" rel="noopener">Implementation plan</a> &mdash; what was built and what's next.</li>
+          <li><a href="https://github.com/gcameron00/different-os/blob/main/docs/CONTENT.md" rel="noopener">Content notes</a> &mdash; source-of-truth for facts and claims.</li>
+        </ul>
+
+        <p><a class="cta" href="/">&larr; Back to the presentation</a></p>
+      </article>
+    </main>
   </body>
 </html>
